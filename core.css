@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  height: 100vh;
+  font-family: "Times New Roman", Times, serif;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.container {
+  text-align: center;
+  padding: 50px;
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+.buttons-container {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.season-btn {
+  padding: 15px 20px;
+  font-weight: bold;
+  font-size: 30px;
+}
+.season-btn[data-season="winter"] {
+  background-color: blue;
+}
+.season-btn[data-season="spring"] {
+  background-color: green;
+}
+.season-btn[data-season="summer"] {
+  background-color: yellow;
+}
+.season-btn[data-season="autumn"] {
+  background-color: orange;
+}
+
+.months-display {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 30px;
+    font-size: 30px;
+}
+.month-block {
+  padding: 15px 20px;
+  /* font-size: 18px; */
+  margin-top: 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  text-transform: capitalize;
+  color: black;
+}
+.birthday-month {
+  border: 2px solid #ff0000;
+  box-shadow: 0 0 15px #911717;
+  transform: scale(1.1);
+}
